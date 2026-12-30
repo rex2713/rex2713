@@ -21,7 +21,6 @@
 - 擅長 **Micro Frontends 微前端架構**，以 iframe 跨域串接服務中心教材系統
 - 使用 **Phaser + React** 開發互動式數據驅動教學遊戲，結合 Google Sheets 自動同步題目
 - 建構 **CI/CD 自動化部署**流程（GitHub Actions / Google Cloud Build）
-- 曾於 AI 人工智慧基金會開發 **AI Chatbot 平台**，運用 Next.js 實作 SSR 與 SEO 優化
 
 ---
 
